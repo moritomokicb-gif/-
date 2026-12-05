@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>ランニング・トーク</title>
+    <link>https://moritomokicb-gif.github.io/-/run/</link>
+    <language>ja</language>
+    <description>テック・ガジェット、アニメ・サブカル、そしてニュースの裏側を考える約30分の個人用トーク番組。音声:AivisSpeech まお、みちのくあいり</description>
+    <itunes:author>ランニング・トーク</itunes:author>
+    <itunes:image href="https://moritomokicb-gif.github.io/-/run/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>12月5日(土) 銅はなぜこんなに高いのか、一時的なブームか構造変化か</title>
+      <description>ジャンル:ニュースの裏側
+・掘れない鉱山:品位の低下、新鉱山まで17年、グラスバーグの事故
+・加工賃がマイナスに:中国に集中する製錬と日本の製錬所
+・電気自動車とデータセンターの需要、アメリカの関税と買いだめ
+・三菱電機のサーボ20パーセント値上げとアルミへの置きかえ
+・11月の急落と反対の見方:天井は揺れるが床は上がっている</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261205.mp3?v=091264de" length="15913004" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261205-091264de</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1989</itunes:duration>
+    </item>
+    <item>
+      <title>12月4日(金) ちいかわの映画は、なぜハウルに並ぶほど稼げたのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・入口の広さ キャラクターが先に知られていた強み
+・かわいいのに怖い 物語が口コミを生んだ
+・入場者特典とグッズ 何度も来てもらう仕組み
+・韓国で300万人 20代と30代が共感した理由
+・反対の見方 特典頼みと作品の寿命</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261204.mp3?v=a4def14c" length="15844667" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261204-a4def14c</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1980</itunes:duration>
+    </item>
+    <item>
+      <title>12月2日(水) 軽EVは日本のふつうのクルマになれるのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・スズキeSKYは26kWhで310km、電池を小さく車を軽くする設計とeアクスル
+・リン酸鉄電池の値下がりと、エンジン軽の値上がりで縮まった価格差
+・補助金は性能20点・供給安定とセキュリティ100点、サクラ58万円とラッコ15万円の差
+・BYDラッコはスライドドアの一番人気ジャンルに先回り、日本勢の反撃は
+・充電インフラとマンション、雪国の課題、ガソリンスタンド半減で見える地方の追い風</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261202.mp3?v=db7e6f72" length="16067230" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261202-db7e6f72</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2008</itunes:duration>
+    </item>
+    <item>
+      <title>12月1日(火) 考えるロボットは工場の仕事をどう変えるのか</title>
+      <description>ジャンル:テクノロジーと社会
+・ティーチングから自分で判断へ、フィジカルエーアイは何が新しいのか
+・日本のロボット導入はなぜ19パーセント減ったのか
+・政府の5原則と10兆5000億円、国と企業が本気になる理由
+・ラダーを書くエーアイと遠隔操作、人の仕事の重心はどこへ移るか
+・ヒューマノイドは期待されすぎか、反対の見方と残る疑問</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261201.mp3?v=9036f76e" length="15877686" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261201-9036f76e</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1984</itunes:duration>
+    </item>
+    <item>
+      <title>11月30日(月) ラピダスの2ナノは間に合うのか</title>
+      <description>ジャンル:テック&amp;ビジネス
+・2ナノとは何か ファウンドリの仕組みとティーエスエムシー一強、ジーエーエー構造
+・技術の壁:動いたトランジスタと、遅れが報じられたエスラム 試作と量産の距離
+・お金の流れ:委託費2兆円超、出資、国の8割保証の融資、総投資7兆円
+・お客さんはいるのか:60社と協議、正式契約はまだ 速さ・値段・地政学で勝負
+・反対の見方:成功確率2〜3割の声、税金の使い道、保険と波及効果という見方</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261130.mp3?v=3de1e829" length="15891270" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261130-3de1e829</guid>
+      <pubDate>Mon, 30 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1986</itunes:duration>
+    </item>
+    <item>
+      <title>11月29日(日) 食料品の消費税1パーセント、暮らしは本当に楽になるのか</title>
+      <description>ジャンル:ニュースの裏側
+・家計にはいくら残るのか 月8万円の食費なら月5000円、ただし値上げと金額差の落とし穴
+・なぜゼロではなく1パーセントなのか レジ改修と仕入税額控除、外食10パーセントとの9ポイント差
+・2年後に何が起きるのか 8パーセントへの復帰、就業者向け支援金、10兆円の財源
+・賛成と反対の見かた、12月2日再開の参院審議で見るべき点</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261129.mp3?v=849bc73a" length="15918855" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261129-849bc73a</guid>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1989</itunes:duration>
+    </item>
+    <item>
+      <title>11月28日(土) ホロライブはなぜゲームで稼ぎ始めたのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・売上横ばいで利益74パーセント増、ホロドリが変えた売上の質
+・グッズとライセンス、原価率が10ポイント下がった理由
+・人にたよる商売の弱さと、卒業・独立の新しい形
+・エニーカラーの「規律ある起用」とカバーの「箱で稼ぐ」戦略
+・ヒット頼み、ファンの財布、タレントへの分配という残る疑問</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261128.mp3?v=cb95502a" length="31845190" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261128-cb95502a</guid>
+      <pubDate>Sat, 28 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1990</itunes:duration>
+    </item>
+    <item>
+      <title>11月27日(金) メガネはスマホの次になれるのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・売れているのは「画面のない」メガネ メタが9割超、700万台の理由
+・画面を載せる壁 重さ・電池・熱・導波路と量産
+・グーグルとサムスンが12月10日に参戦 スマホの次の入り口とエーアイの陣取り合戦
+・プライバシーと「毎日使うのか」問題</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261127.mp3?v=4351829c" length="15749581" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261127-4351829c</guid>
+      <pubDate>Fri, 27 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1968</itunes:duration>
+    </item>
+    <item>
+      <title>11月26日(木) 子どものSNS、年齢で区切れば守れるのか</title>
+      <description>ジャンル:テクノロジーと社会
+・オーストラリア16歳未満禁止の1年、470万アカウント削除でも8割が利用継続
+・年齢はどう確かめる? 自己申告、身分証、AI顔推定、OS側の年齢シグナル
+・フランス違憲判断、EU13歳案、日本は「一律規制より事業者責任」へ
+・賛成派の「公平さ」と慎重派の「居場所・プライバシー」</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261126.mp3?v=f18abe78" length="15812902" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261126-f18abe78</guid>
+      <pubDate>Thu, 26 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1976</itunes:duration>
+    </item>
+    <item>
+      <title>11月25日(水) 三菱電機はなぜ23年続いた看板を作り直したのか</title>
+      <description>ジャンル:テック&amp;ビジネス
+・好調なのに値上げ、ACサーボ20%の理由と物の商売の宿命
+・イーファクトリーからセレンディオートメーションへ、人が判断する改善からエーアイが判断する自律化へ
+・ラダーを下書きするエーアイ、ソニーと作るエーアイの目、聴診器としてのサーボ
+・上はシーメンスの仮想PLC、下は中国シェア3割のイノバンス 挟まれる日本のFA
+・名前だけの刷新か、標準化と囲い込みの壁</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261125.mp3?v=6e94cd5d" length="16287495" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261125-6e94cd5d</guid>
+      <pubDate>Wed, 25 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2035</itunes:duration>
+    </item>
+    <item>
+      <title>11月24日(火) レアアース規制は本当に止まったのか</title>
+      <description>ジャンル:ニュースの裏側
+・停止は1月10日まで、でも止まったのは二階部分だけ 規制の三階建て構造
+・日本向けの両用品目規制と40社のリスト、隠し味の原料はほぼゼロ
+・中国の中と外で19倍、二つの値段の世界と完成品で稼ぐ戦略
+・米国の最低価格、リナスとの長期契約、南鳥島の泥、減ジスプロシウム技術</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261124.mp3?v=9993a3c8" length="31548021" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261124-9993a3c8</guid>
+      <pubDate>Tue, 24 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1971</itunes:duration>
+    </item>
+    <item>
+      <title>11月23日(月) GTA6はなぜ一日で約6000億円を稼げたのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・発売初日37億9000万ドル、前作の4倍超を生んだ13年分の期待
+・開発費は非公表、固定費が巨大で追加1本はほぼタダというゲームの稼ぎ方
+・オンラインとPC版がこれから、初日の売上は「入場料」
+・ひとり勝ちの影響:他社の発売回避、大作競争、開発現場の働き方</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261123.mp3?v=89a0f84c" length="16219577" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261123-89a0f84c</guid>
+      <pubDate>Mon, 23 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2027</itunes:duration>
+    </item>
+    <item>
+      <title>11月22日(日) 13万円のランニングウォッチは何が違うのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・画面と電池のせめぎあい、エムアイピーと有機イーエル
+・デュアルバンドのジーピーエスと手首の心拍、縮まる性能差
+・ガーミンの利益率とカロスの低価格戦略、サブスクの行方
+・使い切れるかどうかで決まる、時計の値段の中身</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261122.mp3?v=afe3cc0f" length="15825232" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261122-afe3cc0f</guid>
+      <pubDate>Sun, 22 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1978</itunes:duration>
+    </item>
+    <item>
+      <title>11月21日(土) エーアイは若手の仕事の入り口を消すのか</title>
+      <description>ジャンル:テクノロジーと社会
+・アメリカのデータ:エーアイの影響を受けやすい職種で22〜25歳の雇用が約19%少ない
+・本当にエーアイのせいか:リモートワーク、雇わない辞めない市場、エーアイウォッシング
+・日本では:席は守られても「経験の質」が薄くなる懸念、指導負担は約8割で増加
+・新人に求められる力のシニア化と、30代エンジニアの暗黙知の価値</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261121.mp3?v=e8e99015" length="31809663" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261121-e8e99015</guid>
+      <pubDate>Sat, 21 Nov 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1988</itunes:duration>
+    </item>
+  </channel>
+</rss>
