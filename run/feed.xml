@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>ランニング・トーク</title>
+    <link>https://moritomokicb-gif.github.io/-/run/</link>
+    <language>ja</language>
+    <description>テック・ガジェット、アニメ・サブカル、そしてニュースの裏側を考える約30分の個人用トーク番組。音声:AivisSpeech まお、みちのくあいり</description>
+    <itunes:author>ランニング・トーク</itunes:author>
+    <itunes:image href="https://moritomokicb-gif.github.io/-/run/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>1月2日(土) ソニーのテレビは、なぜ中国TCLと組むのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・テレビはパネルと規模の勝負に:原価の半分がパネル、メモリ高騰も追い打ち
+・ソニーとTCLそれぞれの事情:49%を残す理由、ライセンスでなく合弁の意味
+・画質の主戦場はバックライト制御へ:ミニLED、RGB、CES 2027の4色方式
+・反対の見方:ブランドの希薄化、シャープとレグザの明暗、段階的撤退説</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20270102.mp3?v=bb7ba524" length="15317203" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20270102-bb7ba524</guid>
+      <pubDate>Sat, 02 Jan 2027 05:00:00 +0900</pubDate>
+      <itunes:duration>1914</itunes:duration>
+    </item>
+    <item>
+      <title>1月1日(金) 年賀状は、このまま消えてしまうのか</title>
+      <description>ジャンル:テクノロジーと社会
+・元日の配達が初めて3億通割れ、ピークの8分の1に
+・会社の年賀状じまい、出さない企業は3社に2社
+・ラインに置きかわった人づきあい、縁は切れずに道具が変わった
+・固定費の重い郵便網と値上げの悪循環、報道されたはがき120円案と新しい料金制度
+・おみやげ需要とエーアイ年賀状、形を変えて残る道</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20270101.mp3?v=d3b3cfc2" length="16098786" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20270101-d3b3cfc2</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0900</pubDate>
+      <itunes:duration>2012</itunes:duration>
+    </item>
+    <item>
+      <title>12月31日(木) アメリカの半導体規制法、日本の装置メーカーの本当のリスクはどこにあるのか</title>
+      <description>ジャンル:テック&amp;ビジネス
+・331対0で可決、トランプ氏は署名せずに成立容認 法律の中身(チップ、クラウド、所在確認、製造装置)
+・東京エレクトロンは売上の34%が中国 新規出荷より怖い「保守・修理」の許可制
+・150日の期限と域外適用、日本政府と欧州の反発
+・中国の対抗措置とレアアース、国産装置35%への伸び</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261231.mp3?v=a0737d85" length="16178199" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261231-a0737d85</guid>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2022</itunes:duration>
+    </item>
+    <item>
+      <title>12月30日(水) 円は、なぜ利上げしても安いままなのか</title>
+      <description>ジャンル:ニュースの裏側
+・日銀は年3回の利上げ、でもアメリカも利上げ:金利差と実質マイナス金利
+・過去最大の黒字なのに円に戻らない:海外の再投資、デジタル赤字、ニーサの海外株
+・27兆円の介入は効いたのか:効き目は一瞬、2022年・2024年との違い
+・財政不安は円安の主犯か:分かれる見方
+・円は割安、それでも戻らない理由と、円高に向かう条件</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261230.mp3?v=b207d72a" length="16063887" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261230-b207d72a</guid>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2007</itunes:duration>
+    </item>
+    <item>
+      <title>12月29日(火) スイッチツーは、なぜ2回目のクリスマスで静かになったのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・12月の1週間は去年の半分以下、5月の1万円値上げから続く低空飛行
+・メモリ高と円安、関税:量産品なのに安くならない時代
+・日本向けモデルは安すぎた?プレステファイブ日本語専用との値段逆転
+・本体を買わせる大作がまだない、互換性のやさしさとブレーキ
+・それでも累計ペースは初代超え、失速か正常化か</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261229.mp3?v=acd55041" length="16078724" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261229-acd55041</guid>
+      <pubDate>Tue, 29 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2009</itunes:duration>
+    </item>
+    <item>
+      <title>12月28日(月) 36万円の折りたたみアイフォーンは、スマホのふつうになれるのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・なぜ36万円なのか、曲がる画面と量産のなれ
+・100個超の部品のヒンジ、画面の線トラブルと100万回の耐久テスト
+・折りたたみの中では首位、でもスマホ全体では3パーセント台の予測
+・買いたいけど待つ人たち、許容価格は15万円前後</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261228.mp3?v=a5c89eda" length="15765673" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261228-a5c89eda</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1970</itunes:duration>
+    </item>
+    <item>
+      <title>12月27日(日) 無人タクシーは、日本の街の足になれるのか</title>
+      <description>ジャンル:テクノロジーと社会
+・世界の現在地:ウェイモ7000台超・週92万回、中国勢も急拡大
+・なぜ日本で今か:タクシー運転手の減少と高齢化
+・東京の陣取り合戦:ウェイモ・ゴー連合、ウーバー・日産連合、ニューモ
+・事故の責任とルール:運行事業者の賠償責任、国交省の新方針、米国のリコール
+・反対の見方:100台の規模、47%の「乗りたくない」、運転手の仕事</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261227.mp3?v=98251c0a" length="15692530" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261227-98251c0a</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1961</itunes:duration>
+    </item>
+    <item>
+      <title>12月26日(土) 宿敵トヨタと日産は、なぜエンジンで手を組むのか</title>
+      <description>ジャンル:テック&amp;ビジネス
+・報道で分かっていること、まだ決まっていないこと
+・イーパワーはなぜ高速が苦手なのか、シリーズ式と遊星歯車の違い
+・日産の台所事情とアメリカのハイブリッドブーム
+・トヨタにとっての量の論理と、ホンダを交えた業界地図
+・実現への壁と、競争が減ることへの懸念</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261226.mp3?v=f073bbb1" length="16015404" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261226-f073bbb1</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2001</itunes:duration>
+    </item>
+    <item>
+      <title>12月25日(金) 予算はなぜ毎年過去最大になるのか</title>
+      <description>ジャンル:ニュースの裏側
+・151兆円を膨らませたもの:社会保障、国債費、防衛費、新しい投資枠
+・補正予算を当初に入れた組み方の変化と、見せ方の論点
+・税収100兆円と新規国債39.5兆円、数字に入らない借金と一回限りの財源
+・金利のある世界:利払い費の見通しと財政のボーナス期
+・積極財政派と慎重派、それぞれの言い分</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261225.mp3?v=e5d0192f" length="16067230" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261225-e5d0192f</guid>
+      <pubDate>Fri, 25 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2008</itunes:duration>
+    </item>
+    <item>
+      <title>12月24日(木) コミケはなぜ、8年ぶりに3日間に戻るのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・出たいサークルは増え、ホールは減った 3日間開催の2つの理由
+・入場無料からリストバンドへ 有料化と混雑分散の仕組み
+・新刊の部数は需要予測 1日勝負のサプライチェーン
+・ネットが会場の入り口に ブースの3Dモデル104億円と海外76か国
+・料金、ボランティア運営、改修後の日数 残る疑問</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261224.mp3?v=860968db" length="15907988" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261224-860968db</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1988</itunes:duration>
+    </item>
+    <item>
+      <title>12月23日(水) 家庭用ヒューマノイドは、本当に家にやってくるのか</title>
+      <description>ジャンル:ガジェット&amp;プロダクト
+・体:部品代の半分以上は関節、減速機とやわらかく負ける設計
+・頭:遠隔操作で手伝いながら学ぶエーアイとプライバシー
+・お金:320万円か月8万円か、1万台予約の中身と中国勢の価格攻勢
+・反対の見方:専門家電で十分か、日本の住宅と介護保険の壁</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261223.mp3?v=d53a2c10" length="16022927" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261223-d53a2c10</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2002</itunes:duration>
+    </item>
+    <item>
+      <title>12月22日(火) エーアイが増えると、わたしたちの電気代は上がるのか</title>
+      <description>ジャンル:テクノロジーと社会
+・データセンター需要は2035年度に約10倍、東京電力管内の接続枠15ギガワットは東京都ひとつ分
+・アメリカの東側の電力網では入札が上限に張りつき、データセンター由来の費用は累計約294億ドル
+・送電網の費用の62パーセントを一般利用者が負担、昔のままの割り勘ルールが原因
+・日本の電気代に効く仕組み:託送料金と一般負担、需要予測が外れるリスク
+・住民とのあつれきと政府の行動計画、北海道や中部への分散と排熱利用</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261222.mp3?v=6b841b73" length="15050963" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261222-6b841b73</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1881</itunes:duration>
+    </item>
+    <item>
+      <title>12月21日(月) エーアイの頭脳は、自作チップに移るのか</title>
+      <description>ジャンル:テック&amp;ビジネス
+・ブロードコムのエーアイ売上が1年で3.5倍、自作チップのお手伝い屋とは
+・汎用ジーピーユーと専用チップ、学習と推論のすみ分け
+・エヌビディアの取り分は80パーセントから75パーセントへ、グーグルのティーピーユー連合
+・ブロードコムの危うさ 利益率の低下と1社への集中
+・岐阜のイビデンが両がけで5000億円投資 それでもエヌビディアが負けない理由</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261221.mp3?v=e560ac7d" length="15725549" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261221-e560ac7d</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1965</itunes:duration>
+    </item>
+    <item>
+      <title>12月20日(日) 東京の税金を地方に回すのは公平なのか</title>
+      <description>ジャンル:ニュースの裏側
+・法人事業税の配り直しを52パーセントへ、都から地方に約4800億円
+・東京は本当に余っているのか 財源超過額2.2兆円と都の反論
+・隣の3県が怒る理由 保育料や水道代の差と人材の取り合い
+・15分の首相・知事会談と見返り、名古屋市は今年交付団体に
+・何を公平と呼ぶか 古くなった税の物差し</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261220.mp3?v=874baed1" length="15857415" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261220-874baed1</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>1982</itunes:duration>
+    </item>
+    <item>
+      <title>12月19日(土) ジーティーエーシックスは、なぜ映画より稼げるのか</title>
+      <description>ジャンル:アニメ&amp;サブカル
+・発売初日に37億9000万ドル(約6000億円)、発売前3250万本、日本でも箱だけで初週約20万本
+・売れた4つの理由:13年の待ち時間、大人のお客さん、見るだけの人、ゲーム機ごと買わせる力
+・お金の流れ:推計10億ドル超の開発費と、前作を13年支えたオンライン課金、シックスは発売時オンラインなし
+・日本の別の勝ち方:カプコンは販売の約84%が旧作、ポコピアはアイデアで勝負
+・残る疑問:推計の数字、暴力表現とイラクの販売禁止、再現できるのか、値上げと業界の偏り</description>
+      <enclosure url="https://moritomokicb-gif.github.io/-/run/episodes/RunTalk_20261219.mp3?v=b2cb7b9b" length="16338068" type="audio/mpeg"/>
+      <guid isPermaLink="false">run-talk-20261219-b2cb7b9b</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 +0900</pubDate>
+      <itunes:duration>2042</itunes:duration>
+    </item>
+  </channel>
+</rss>
